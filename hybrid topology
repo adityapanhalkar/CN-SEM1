@@ -1,6 +1,8 @@
-add 4 pt switch horizontally
-add 3 pc to 1st switch 1 for second 2 for third 3 for forth
-connect with orange thunderbolt
-assign ip to all pcs 192.168.1.1,2,3,4,5,6,7,8,9
-assign default gateway 192.168.2.1
-send packets
+Add 4 PT switches horizontally  
+Add 3 PCs to 1st switch, 1 to second, 2 to third, 3 to fourth  
+Connect with orange thunderbolt  
+Assign IP to all PCs: 192.168.1.1, 2, 3, 4, 5, 6, 7, 8, 9  
+Assign default gateway: 192.168.2.1  
+Send packets  
+
+**Working:** The switches connect the PCs and forward packets through the network toward their destination. When a packet is sent, the switches direct it through the connected links to the destination PC. Use the Simple PDU tool to test packet delivery.
