@@ -7,5 +7,5 @@ Add default gateway: `192.168.2.1`
 Send packets  
 
 **Working:** The switch connects the PCs and server, forwarding packets to the correct destination.
-Assigning each PC a unique IP address allows devices to be identified on the network.
+Assigning each PC a unique IP address allows devices to be identified on the network. 
 Use the Simple PDU tool to test packet delivery.
