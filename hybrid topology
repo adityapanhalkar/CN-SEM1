@@ -5,4 +5,6 @@ Assign IP to all PCs: 192.168.1.1, 2, 3, 4, 5, 6, 7, 8, 9
 Assign default gateway: 192.168.2.1  
 Send packets  
 
-**Working:** The switches connect the PCs and forward packets through the network toward their destination. When a packet is sent, the switches direct it through the connected links to the destination PC. Use the Simple PDU tool to test packet delivery.
+**Working:** The switches connect the PCs and forward packets through the network toward their destination.
+When a packet is sent, the switches direct it through the connected links to the destination PC.
+Use the Simple PDU tool to test packet delivery.
