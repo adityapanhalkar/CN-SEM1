@@ -1,14 +1,19 @@
-add 1 pc
-add 1 server
-add 1 2960 switch
-add access point
-add fan 
-add coffe
-add garage door
-add lamp
-In server: add ip 194.168.1.1
-in dhcp 
-ip 194.168.1.10
-maximum number of suer 100
-add DigiDev[ssid] in fan, coffee, garage door, lamp, access point
+
 go static, dhcp
+Add 1 PC  
+Add 1 server  
+Add 1 2960 switch  
+Add access point  
+Add fan  
+Add coffee maker  
+Add garage door  
+Add lamp  
+
+In the server, assign IP address `194.168.1.1`.  
+In DHCP, set the starting IP address to `194.168.1.10` and the maximum number of users to `100`.  
+Set the SSID to `DigiDev` on the fan, coffee maker, garage door, lamp, and access point.  
+Set the devices’ IP configuration to DHCP.  
+
+**Working:** The server provides IP addresses to devices that request them through DHCP.
+The access point connects the wireless IoT devices to the network using the `DigiDev` SSID. Once connected and assigned IP addresses,
+the PC can communicate with the devices through the switch and access point.
