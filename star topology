@@ -1,8 +1,11 @@
-add pt switch 
-add 2 extra ports
-get 6 pcs
-choose and connect pc to server with orange thunder 
-assign ip to all the pc
-ip should be 192.168.1.2 and continue
-add default gateway as 192.168.2.1
-send packets
+Add PT switch  
+Add 2 extra ports  
+Get 6 PCs  
+Choose and connect PCs to the server with orange thunderbolt  
+Assign IP addresses to all PCs: `192.168.1.2` and continue sequentially  
+Add default gateway: `192.168.2.1`  
+Send packets  
+
+**Working:** The switch connects the PCs and server, forwarding packets to the correct destination.
+Assigning each PC a unique IP address allows devices to be identified on the network.
+Use the Simple PDU tool to test packet delivery.
