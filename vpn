@@ -1,0 +1,84 @@
+6. VPN (Virtual Private Network)
+
+1. Required Devices
+
+S.No.| Device| Quantity / Model
+1| Router| 4 × Cisco 2811
+2| Switch| 2 × Cisco 2960-24TT
+3| PC| 4
+4| IP Configuration| 4 IP addresses for PCs + Gateway
+
+2. Network Configuration
+
+1. Configure Router-2 Network Ethernet interfaces (noted as ON's in the original).
+2. Assign IPv4 addresses.
+3. Configure RIP addressing/routing.
+4. Create a rectangular tunnel as shown in the diagram (blue tunnel).
+5. Assign 2 IP addresses to the rectangular tunnel.
+6. Open the PC Command Prompt.
+7. Use "tracert" to trace another PC's IP address.
+8. Use "tracert" to trace the router's IP address.
+
+---
+
+3. Router 0 Configuration
+
+Open Router 0 → CLI.
+
+Execute the following commands:
+
+exit
+enable
+configure terminal
+interface tunnel 0
+ip address 192.168.1.1 255.255.255.0
+tunnel source fa0/1
+tunnel destination 80.0.0.2
+
+The next handwritten command appears to be "close".
+Verify this before executing; Cisco IOS interface configuration normally uses "exit" to leave the interface configuration mode.
+
+---
+
+4. PC-1 Configuration
+
+Open PC-1 → Desktop → Command Prompt.
+
+Run the following command:
+
+tracert 192.168.1.2
+
+---
+
+5. Last Router Configuration
+
+Open Last Router → CLI.
+
+Execute the following commands:
+
+exit
+interface tunnel 0
+ip address 192.168.1.2 255.255.255.0
+tunnel source fa0/0
+tunnel destination 60.0.0.1
+exit
+
+---
+
+6. Traceroute Verification
+
+Open the PC Command Prompt and execute:
+
+tracert 192.168.1.2
+
+---
+
+7. Expected Practical Outcome
+
+- Four routers, two switches, and four PCs are used.
+- IPv4 addresses are assigned to the PCs and gateways.
+- RIP routing is configured.
+- A rectangular tunnel is configured between the routers.
+- Tunnel interfaces are assigned IP addresses.
+- Tunnel source and destination addresses are configured.
+- Connectivity is tested using the "tracert" command.
