@@ -1,0 +1,6 @@
+add 4 pt switch horizontally
+add 3 pc to 1st switch 1 for second 2 for third 3 for forth
+connect with orange thunderbolt
+assign ip to all pcs 192.168.1.1,2,3,4,5,6,7,8,9
+assign default gateway 192.168.2.1
+send packets

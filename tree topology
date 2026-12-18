@@ -1,0 +1,7 @@
+add 8 pt switch
+add 8 pcs above pt switch 
+connect with red thunderbolt to pc with switch
+then all pt switch with onw pt switch
+assign ip to all pcs should be 192.168.1.1,2,3,4,5,6,7,8
+add a default gateway too all pcs 192.168.2.1
+send packets

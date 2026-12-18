@@ -1,0 +1,14 @@
+add 1 pc
+add 1 server
+add 1 2960 switch
+add access point
+add fan 
+add coffe
+add garage door
+add lamp
+In server: add ip 194.168.1.1
+in dhcp 
+ip 194.168.1.10
+maximum number of suer 100
+add DigiDev[ssid] in fan, coffee, garage door, lamp, access point
+go static, dhcp

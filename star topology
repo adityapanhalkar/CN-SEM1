@@ -1,0 +1,8 @@
+add pt switch 
+add 2 extra ports
+get 6 pcs
+choose and connect pc to server with orange thunder 
+assign ip to all the pc
+ip should be 192.168.1.2 and continue
+add default gateway as 192.168.2.1
+send packets
